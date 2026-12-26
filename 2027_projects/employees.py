@@ -12,18 +12,4 @@ ODs.dtypes                                      # datatypes of each column
 ODs.shape
 
 ODs.dtypes
-                  
-# st.write(ODs4)
-
-# ODs5 = ODs[ODs["OD_barcode"].astype(str).str.strip().str.lower() != "none"]
-
-# # ODs6 = ODs[
-# #     ODs["OD_barcode"].astype(str).str.strip() != ""]
-
-# ODs4.shape
-
-# ODs4.count(0)
-# ODs4.dtypes
-
-# # converting the datatype of barcode colulmn to integer
-# ODs4['OD_barcode'] = ODs4['OD_barcode'].astype('Int64')
+                
