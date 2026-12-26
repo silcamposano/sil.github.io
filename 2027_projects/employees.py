@@ -1,7 +1,16 @@
-import pandas as pd
 import streamlit as st
+import pandas as pd
+from pathlib import Path
 
-ODs = pd.read_excel("data/employees.xlsx")
+# Identify the application directory
+BASE_DIR = Path(__file__).resolve().parent
+
+# Locate the Excel file
+file_path = BASE_DIR / "data" / "employees.xlsx"
+
+# Read Excel file
+ODs = pd.read_excel(file_path)
+
 
 ODs.shape[0]                                    # number of rows
 
